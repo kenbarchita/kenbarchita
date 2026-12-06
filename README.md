@@ -34,7 +34,6 @@ Today I build **full stack**, from the interface to the database and API, using 
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[Your full-stack app](https://github.com/kenjhi/your-repo)** | One line on what it does and who it's for | Next.js · TypeScript · PostgreSQL |
 | **Signal Room** | A music discovery concept built around album artwork | Next.js · TypeScript · Tailwind CSS |
 | **Field Notes** | A photo-led travel journal for mobile | React · TypeScript · Figma |
 
