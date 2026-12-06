@@ -1,6 +1,6 @@
 <!-- Banner: once the portfolio is deployed, this shows its share image. Replace the domain with your real one. -->
 <a href="https://ken-portfolio-one.vercel.app/">
-  <img src="https://your-portfolio-domain.com/opengraph-image.jpg" alt="Hi, I'm Ken. Frontend developer: I turn designs into fast, polished web apps." width="100%" />
+  <img src="https://ken-portfolio-one.vercel.app/opengraph-image.jpg" alt="Hi, I'm Ken. Frontend developer: I turn designs into fast, polished web apps." width="100%" />
 </a>
 
 <div align="center">
